@@ -8966,6 +8966,26 @@
     "status": "open"
   },
   {
+    "id": "b323f34056ead49f",
+    "title": "Lecturer",
+    "school": "North Carolina State University",
+    "location": "NC",
+    "state": "NC",
+    "school_rank": "46",
+    "rank": "Lecturer",
+    "track": "tenure-track",
+    "field": [
+      "computer science"
+    ],
+    "deadline": "",
+    "source": "CS/school career page",
+    "source_url": "https://jobs.ncsu.edu/postings/238570",
+    "source_page": "https://jobs.ncsu.edu/postings/search?utf8=%E2%9C%93&query=&query_v0_posted_at_date=&1196%5B%5D=10&1196%5B%5D=4&1196%5B%5D=11&commit=Search",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "open"
+  },
+  {
     "id": "d61a77ebb82923d5",
     "title": "Lecturer of Data Science",
     "school": "North Carolina State University",
